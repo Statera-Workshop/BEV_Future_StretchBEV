@@ -1,0 +1,17 @@
+{
+ "name": "drv4_stretchbev",
+ "group": "P4_DRIVE",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than the constant map",
+ "metric": "val IoU of the vehicle area, 0.5-2 s ahead",
+ "value": 0.0,
+ "chance": 0.0364,
+ "first10_loss": 0.72785,
+ "last10_loss": 0.03475,
+ "gpu_h": 0.051,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 18:43",
+ "notes": "StretchBEV (Akan & Guney 2022): residual updates of a latent state with an own stochastic variable per future step; per step [0.0, 0.0, 0.0, 0.0], reference [0.038, 0.038, 0.037, 0.033]; with the images of other frames 0.0000; 4905 train / 813 val windows, 10000 steps, batch 6; peak VRAM 2.1 GiB; seed 777"
+}
